@@ -1,0 +1,40 @@
+:root {
+  --negro: #1c1c1c;
+  --marron-oscuro: #4e342e;
+  --marron-claro: #8d6e63;
+  --beige: #e0e0cb;
+  --blanco: #faf9f6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background-color: var(--negro);
+  color: var(--beige);
+  font-family: "Poppins", sans-serif;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* ocupa toda la ventana */
+}
+
+main {
+  flex: 1; /* empuja el footer hacia abajo */
+}
+
+.navbar {
+  background-color: rgba(0, 0, 0, 0.4);
+  color: var(--beige);
+}
+
+.footer {
+  background-color: rgba(0, 0, 0, 0.4);
+}
